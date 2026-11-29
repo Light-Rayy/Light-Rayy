@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="Active quests: full-stack development (main), backend architecture, data science, AI and machine learning, core CS and engineering">
+  <title>Active quests: full-stack development (main), backend architecture, data science, AI and machine learning, core CS and engineering</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D101B"/><stop offset="1" stop-color="#151B30"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1E2742" stroke-width="1" opacity=".6"/></pattern>
+    <linearGradient id="spec" x1="0" y1="0" x2="1" y2="0"><stop offset="0.000" stop-color="#FF2A85"/><stop offset="0.167" stop-color="#FF8A00"/><stop offset="0.333" stop-color="#FFD60A"/><stop offset="0.500" stop-color="#2BFF88"/><stop offset="0.667" stop-color="#00F0FF"/><stop offset="0.833" stop-color="#3A86FF"/><stop offset="1.000" stop-color="#9D4EDD"/></linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00F0FF"/><stop offset=".55" stop-color="#9D4EDD"/><stop offset="1" stop-color="#FF2A85"/></linearGradient>
+    <linearGradient id="brandv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00F0FF"/><stop offset=".5" stop-color="#9D4EDD"/><stop offset="1" stop-color="#FF2A85"/></linearGradient>
+    <radialGradient id="spark"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#00F0FF" stop-opacity=".6"/><stop offset="1" stop-color="#00F0FF" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+  <rect width="1200" height="430" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="430" rx="14" fill="url(#grid)" opacity=".7"/>
+  <rect x=".75" y=".75" width="1198.5" height="428.5" rx="14" fill="none" stroke="#1E2742" stroke-width="1.5"/>
+
+  <text x="44" y="67" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="24" font-weight="bold" letter-spacing="0" fill="#FF2A85" >01</text>
+  <circle cx="108" cy="59" r="6" fill="#FF2A85"><animate attributeName="opacity" values="1;.35;1" dur="2.0s" repeatCount="indefinite"/></circle>
+  <text x="130" y="56" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="24" font-weight="bold" letter-spacing="0" fill="#E8EAF0" >Full-Stack Development</text>
+  <text x="130" y="82" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="18" font-weight="normal" letter-spacing="0" fill="#9298A5" >Wiring sleek frontends to solid backend logic</text>
+  <rect x="1012.0" y="42" width="148.0" height="36" rx="18" fill="#FF2A85" fill-opacity=".12" stroke="#FF2A85" stroke-opacity=".8" stroke-width="1.5"/>
+  <text x="1086.0" y="66" text-anchor="middle" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="bold" letter-spacing="1" fill="#FF2A85">MAIN QUEST</text>
+  <rect x="44" y="97" width="1112" height="1" fill="#1E2742"/>
+  <text x="44" y="145" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="24" font-weight="bold" letter-spacing="0" fill="#00F0FF" >02</text>
+  <circle cx="108" cy="137" r="6" fill="#00F0FF"><animate attributeName="opacity" values="1;.35;1" dur="2.3s" repeatCount="indefinite"/></circle>
+  <text x="130" y="134" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="24" font-weight="bold" letter-spacing="0" fill="#E8EAF0" >Backend Architecture</text>
+  <text x="130" y="160" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="18" font-weight="normal" letter-spacing="0" fill="#9298A5" >Designing clean APIs, schemas, and Django services</text>
+  <rect x="1001.2" y="120" width="158.8" height="36" rx="18" fill="#00F0FF" fill-opacity=".12" stroke="#00F0FF" stroke-opacity=".8" stroke-width="1.5"/>
+  <text x="1080.6" y="144" text-anchor="middle" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="bold" letter-spacing="1" fill="#00F0FF">LEVELING UP</text>
+  <rect x="44" y="175" width="1112" height="1" fill="#1E2742"/>
+  <text x="44" y="223" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="24" font-weight="bold" letter-spacing="0" fill="#00F0FF" >03</text>
+  <circle cx="108" cy="215" r="6" fill="#00F0FF"><animate attributeName="opacity" values="1;.35;1" dur="2.6s" repeatCount="indefinite"/></circle>
+  <text x="130" y="212" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="24" font-weight="bold" letter-spacing="0" fill="#E8EAF0" >Data Science</text>
+  <text x="130" y="238" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="18" font-weight="normal" letter-spacing="0" fill="#9298A5" >Crunching and visualizing data with Pandas and Matplotlib</text>
+  <rect x="1001.2" y="198" width="158.8" height="36" rx="18" fill="#00F0FF" fill-opacity=".12" stroke="#00F0FF" stroke-opacity=".8" stroke-width="1.5"/>
+  <text x="1080.6" y="222" text-anchor="middle" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="bold" letter-spacing="1" fill="#00F0FF">LEVELING UP</text>
+  <rect x="44" y="253" width="1112" height="1" fill="#1E2742"/>
+  <text x="44" y="301" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="24" font-weight="bold" letter-spacing="0" fill="#9D4EDD" >04</text>
+  <circle cx="108" cy="293" r="6" fill="#9D4EDD"><animate attributeName="opacity" values="1;.35;1" dur="2.9s" repeatCount="indefinite"/></circle>
+  <text x="130" y="290" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="24" font-weight="bold" letter-spacing="0" fill="#E8EAF0" >AI &amp; Machine Learning</text>
+  <text x="130" y="316" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="18" font-weight="normal" letter-spacing="0" fill="#9298A5" >Exploring ML fundamentals and intelligent software</text>
+  <rect x="1022.8" y="276" width="137.2" height="36" rx="18" fill="#9D4EDD" fill-opacity=".12" stroke="#9D4EDD" stroke-opacity=".8" stroke-width="1.5"/>
+  <text x="1091.4" y="300" text-anchor="middle" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="bold" letter-spacing="1" fill="#9D4EDD">EXPLORING</text>
+  <rect x="44" y="331" width="1112" height="1" fill="#1E2742"/>
+  <text x="44" y="379" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="24" font-weight="bold" letter-spacing="0" fill="#FF8A00" >05</text>
+  <circle cx="108" cy="371" r="6" fill="#FF8A00"><animate attributeName="opacity" values="1;.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+  <text x="130" y="368" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="24" font-weight="bold" letter-spacing="0" fill="#E8EAF0" >Core CS &amp; Engineering</text>
+  <text x="130" y="394" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="18" font-weight="normal" letter-spacing="0" fill="#9298A5" >Sharpening DSA problem-solving and Git workflows</text>
+  <rect x="1001.2" y="354" width="158.8" height="36" rx="18" fill="#FF8A00" fill-opacity=".12" stroke="#FF8A00" stroke-opacity=".8" stroke-width="1.5"/>
+  <text x="1080.6" y="378" text-anchor="middle" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="bold" letter-spacing="1" fill="#FF8A00">DAILY GRIND</text>
+</svg>

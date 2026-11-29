@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 72" width="250" height="72" role="img" aria-label="Email: say hello">
+  <title>Email: say hello</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D101B"/><stop offset="1" stop-color="#151B30"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1E2742" stroke-width="1" opacity=".6"/></pattern>
+    <linearGradient id="spec" x1="0" y1="0" x2="1" y2="0"><stop offset="0.000" stop-color="#FF2A85"/><stop offset="0.167" stop-color="#FF8A00"/><stop offset="0.333" stop-color="#FFD60A"/><stop offset="0.500" stop-color="#2BFF88"/><stop offset="0.667" stop-color="#00F0FF"/><stop offset="0.833" stop-color="#3A86FF"/><stop offset="1.000" stop-color="#9D4EDD"/></linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00F0FF"/><stop offset=".55" stop-color="#9D4EDD"/><stop offset="1" stop-color="#FF2A85"/></linearGradient>
+    <linearGradient id="brandv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00F0FF"/><stop offset=".5" stop-color="#9D4EDD"/><stop offset="1" stop-color="#FF2A85"/></linearGradient>
+    <radialGradient id="spark"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#00F0FF" stop-opacity=".6"/><stop offset="1" stop-color="#00F0FF" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+  <rect x="1" y="1" width="248" height="70" rx="14" fill="url(#bg)" stroke="#3A86FF" stroke-width="1.8"><animate attributeName="stroke-opacity" values=".45;1;.45" dur="3.2s" repeatCount="indefinite"/></rect>
+  <circle cx="40" cy="36" r="24" fill="#3A86FF" fill-opacity=".1" stroke="#3A86FF" stroke-opacity=".5"/>
+  <g stroke="#3A86FF" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="27" y="27" width="26" height="18" rx="3"/><polyline points="28,29 40,39 52,29"/></g>
+  <text x="80" y="34" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="22" font-weight="bold" letter-spacing="1" fill="#E8EAF0" >EMAIL</text>
+  <text x="80" y="56" text-anchor="start" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="15" font-weight="normal" letter-spacing="0" fill="#9298A5" >say hello</text>
+</svg>

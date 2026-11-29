@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="1200" height="76" role="img" aria-label="BCA class of 2027 · Bengaluru, India · Full-stack track · Learning and building">
+  <title>BCA class of 2027 · Bengaluru, India · Full-stack track · Learning and building</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D101B"/><stop offset="1" stop-color="#151B30"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1E2742" stroke-width="1" opacity=".6"/></pattern>
+    <linearGradient id="spec" x1="0" y1="0" x2="1" y2="0"><stop offset="0.000" stop-color="#FF2A85"/><stop offset="0.167" stop-color="#FF8A00"/><stop offset="0.333" stop-color="#FFD60A"/><stop offset="0.500" stop-color="#2BFF88"/><stop offset="0.667" stop-color="#00F0FF"/><stop offset="0.833" stop-color="#3A86FF"/><stop offset="1.000" stop-color="#9D4EDD"/></linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00F0FF"/><stop offset=".55" stop-color="#9D4EDD"/><stop offset="1" stop-color="#FF2A85"/></linearGradient>
+    <linearGradient id="brandv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00F0FF"/><stop offset=".5" stop-color="#9D4EDD"/><stop offset="1" stop-color="#FF2A85"/></linearGradient>
+    <radialGradient id="spark"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#00F0FF" stop-opacity=".6"/><stop offset="1" stop-color="#00F0FF" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+  <rect width="1200" height="76" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="76" rx="14" fill="url(#grid)" opacity=".7"/>
+  <rect x=".75" y=".75" width="1198.5" height="74.5" rx="14" fill="none" stroke="#1E2742" stroke-width="1.5"/>
+
+  <rect x="90.2" y="16.0" width="267.2" height="44" rx="22" fill="#9D4EDD" fill-opacity=".12" stroke="#9D4EDD" stroke-opacity=".8" stroke-width="1.5"/><circle cx="112.2" cy="38.0" r="5" fill="#9D4EDD"></circle><text x="130.2" y="44.0" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="18" fill="#E8EAF0" textLength="205.2" lengthAdjust="spacingAndGlyphs">BCA · CLASS OF 2027</text>
+  <rect x="373.4" y="16.0" width="202.4" height="44" rx="22" fill="#00F0FF" fill-opacity=".12" stroke="#00F0FF" stroke-opacity=".8" stroke-width="1.5"/><circle cx="395.4" cy="38.0" r="5" fill="#00F0FF"></circle><text x="413.4" y="44.0" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="18" fill="#E8EAF0" textLength="140.4" lengthAdjust="spacingAndGlyphs">BENGALURU, IN</text>
+  <rect x="591.8" y="16.0" width="234.8" height="44" rx="22" fill="#FF2A85" fill-opacity=".12" stroke="#FF2A85" stroke-opacity=".8" stroke-width="1.5"/><circle cx="613.8" cy="38.0" r="5" fill="#FF2A85"></circle><text x="631.8" y="44.0" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="18" fill="#E8EAF0" textLength="172.8" lengthAdjust="spacingAndGlyphs">FULL-STACK TRACK</text>
+  <rect x="842.6" y="16.0" width="267.2" height="44" rx="22" fill="#2BFF88" fill-opacity=".12" stroke="#2BFF88" stroke-opacity=".8" stroke-width="1.5"/><circle cx="864.6" cy="38.0" r="5" fill="#2BFF88"><animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle><text x="882.6" y="44.0" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="18" fill="#E8EAF0" textLength="205.2" lengthAdjust="spacingAndGlyphs">LEARNING &amp; BUILDING</text>
+</svg>
