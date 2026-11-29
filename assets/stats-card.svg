@@ -16,26 +16,26 @@
   <rect x="40" y="94" width="360" height="104" rx="12" fill="#0D101B" fill-opacity=".75" stroke="#00F0FF" stroke-opacity=".55" stroke-width="1.5"/>
   <rect x="40" y="114" width="5" height="64" rx="2.5" fill="#00F0FF"/>
   <text x="68" y="130" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1" fill="#9298A5">PUBLIC REPOS</text>
-  <text x="68" y="179" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="48" font-weight="700" fill="url(#brand)">--</text>
+  <text x="68" y="179" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="48" font-weight="700" fill="url(#brand)">3</text>
   <rect x="420" y="94" width="360" height="104" rx="12" fill="#0D101B" fill-opacity=".75" stroke="#FF2A85" stroke-opacity=".55" stroke-width="1.5"/>
   <rect x="420" y="114" width="5" height="64" rx="2.5" fill="#FF2A85"/>
   <text x="448" y="130" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1" fill="#9298A5">TOTAL STARS</text>
-  <text x="448" y="179" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="48" font-weight="700" fill="url(#brand)">--</text>
+  <text x="448" y="179" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="48" font-weight="700" fill="url(#brand)">0</text>
   <rect x="800" y="94" width="360" height="104" rx="12" fill="#0D101B" fill-opacity=".75" stroke="#9D4EDD" stroke-opacity=".55" stroke-width="1.5"/>
   <rect x="800" y="114" width="5" height="64" rx="2.5" fill="#9D4EDD"/>
   <text x="828" y="130" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1" fill="#9298A5">FOLLOWERS</text>
-  <text x="828" y="179" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="48" font-weight="700" fill="url(#brand)">--</text>
+  <text x="828" y="179" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="48" font-weight="700" fill="url(#brand)">3</text>
   <rect x="40" y="218" width="360" height="104" rx="12" fill="#0D101B" fill-opacity=".75" stroke="#00F0FF" stroke-opacity=".55" stroke-width="1.5"/>
   <rect x="40" y="238" width="5" height="64" rx="2.5" fill="#00F0FF"/>
   <text x="68" y="254" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1" fill="#9298A5">CONTRIBUTIONS · 1Y</text>
-  <text x="68" y="303" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="48" font-weight="700" fill="url(#brand)">--</text>
+  <text x="68" y="303" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="48" font-weight="700" fill="url(#brand)">6</text>
   <rect x="420" y="218" width="360" height="104" rx="12" fill="#0D101B" fill-opacity=".75" stroke="#FF2A85" stroke-opacity=".55" stroke-width="1.5"/>
   <rect x="420" y="238" width="5" height="64" rx="2.5" fill="#FF2A85"/>
   <text x="448" y="254" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1" fill="#9298A5">CURRENT STREAK · DAYS</text>
-  <text x="448" y="303" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="48" font-weight="700" fill="url(#brand)">--</text>
+  <text x="448" y="303" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="48" font-weight="700" fill="url(#brand)">1</text>
   <rect x="800" y="218" width="360" height="104" rx="12" fill="#0D101B" fill-opacity=".75" stroke="#9D4EDD" stroke-opacity=".55" stroke-width="1.5"/>
   <rect x="800" y="238" width="5" height="64" rx="2.5" fill="#9D4EDD"/>
   <text x="828" y="254" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1" fill="#9298A5">LONGEST STREAK · DAYS</text>
-  <text x="828" y="303" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="48" font-weight="700" fill="url(#brand)">--</text>
-  <text x="600" y="366" text-anchor="middle" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="16" letter-spacing="1" fill="#9298A5">awaiting first sync · run the Profile Sync workflow once</text>
+  <text x="828" y="303" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="48" font-weight="700" fill="url(#brand)">1</text>
+  <text x="600" y="366" text-anchor="middle" font-family="'Courier New',Consolas,'DejaVu Sans Mono',monospace" font-size="16" letter-spacing="1" fill="#9298A5">auto-synced · 29 Nov 2026 · 17:27 UTC</text>
 </svg>
