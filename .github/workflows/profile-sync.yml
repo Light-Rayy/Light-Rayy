@@ -1,0 +1,64 @@
+name: Profile Sync
+
+# Refreshes the self-hosted telemetry in /assets (stats card, languages card, snake)
+# and commits it back to the repo. Everything the README shows lives in this repo.
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"      # every 12 hours
+  workflow_dispatch:            # Actions tab -> Profile Sync -> Run workflow
+  push:
+    branches: [main, master]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/profile-sync.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-sync
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build stats + languages cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python scripts/generate_stats.py
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?palette=github-dark&color_snake=#FF2A85
+
+      - name: Give the snake the theme background
+        run: |
+          python - <<'PY'
+          import pathlib, re
+          src = pathlib.Path("dist/github-snake.svg").read_text(encoding="utf-8")
+          tag = re.search(r"<svg[^>]*>", src).group(0)
+          x, y, w, h = map(float, re.search(r'viewBox="([^"]+)"', tag).group(1).replace(",", " ").split())
+          bg = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="#0D101B"/>'
+          pathlib.Path("assets/github-snake.svg").write_text(src.replace(tag, tag + bg, 1), encoding="utf-8")
+          PY
+
+      - name: Commit refreshed assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-card.svg assets/langs-card.svg assets/github-snake.svg
+          git diff --cached --quiet || git commit -m "chore: sync profile telemetry"
+          git push
